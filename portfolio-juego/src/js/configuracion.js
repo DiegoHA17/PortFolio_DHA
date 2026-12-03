@@ -422,7 +422,7 @@ export const OBJETOS_ESCENARIO_4 = [
         teclaInteraccion: "KeyE",
         mensajeInteraccionKey: "interactions.cv",
         mensajeInteraccion: "Pulsa E para descargar el CV",
-        url: "src/assets/documentos/cv/CV.pdf",
+        url: "src/assets/documentos/cv/CV-Diego-Herrera-Ayuso.pdf",
         descarga: true
     }
 ];
